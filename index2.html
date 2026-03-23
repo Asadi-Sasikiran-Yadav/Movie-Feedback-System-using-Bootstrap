@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Movie Feedback System</title>
+</head>
+
+<body style="background-image:url('https://images.pexels.com/photos/7234413/pexels-photo-7234413.jpeg');background-size:cover;">
+
+    <header class="text-center pt-3 position-relative" style="color:white">
+
+        <h1>
+            Movie Feedback
+            <span style="color:rgb(226,96,2)">System</span>
+        </h1>
+
+        <button id="logoutBtn"
+            class="btn position-absolute"
+            style="right:20px;top:20px;border:1px solid rgb(226,96,2);color:rgb(226,96,2)">
+            Logout
+        </button>
+
+    </header>
+
+
+    <div class="container mt-5">
+
+        <div class="row g-4 movies-section">
+
+            <div class="col-md-4 col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100 movie-card">
+
+                    <img src="https://wallpapers.oneindia.com/ph-1024x768/2015/05/prabhas-shivudu-role-in-baahubali-movie_143140913210.jpg"
+                        class="card-img-top"
+                        style="height:230px;object-fit:cover">
+
+                    <div class="card-body">
+
+                        <h5 style="color:rgb(226,96,2)">Bahubali</h5>
+
+                        <div class="rating mb-2">
+
+                            <button class="btn btn-sm rate-btn"
+                                style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">1</button>
+
+                            <button class="btn btn-sm rate-btn"
+                                style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">2</button>
+
+                            <button class="btn btn-sm rate-btn"
+                                style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">3</button>
+
+                            <button class="btn btn-sm rate-btn"
+                                style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">4</button>
+
+                            <button class="btn btn-sm rate-btn"
+                                style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">5</button>
+
+                        </div>
+
+                        <textarea class="form-control feedback-text mb-2"></textarea>
+
+                        <button class="submit-btn btn btn-sm"
+                            style="background:rgb(226,96,2);color:white">
+                            Submit
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4 col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100 movie-card">
+
+                    <img src="https://kashmirobserver.net/wp-content/uploads/2025/12/Dhurandhar.jpg"
+                        class="card-img-top"
+                        style="height:230px;object-fit:cover">
+
+                    <div class="card-body">
+
+                        <h5 style="color:rgb(226,96,2)">Dhurandhar</h5>
+
+                        <div class="rating mb-2">
+
+                            <button class="btn btn-sm rate-btn"
+                                style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">1</button>
+
+                            <button class="btn btn-sm rate-btn"
+                                style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">2</button>
+
+                            <button class="btn btn-sm rate-btn"
+                                style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">3</button>
+
+                            <button class="btn btn-sm rate-btn"
+                                style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">4</button>
+
+                            <button class="btn btn-sm rate-btn"
+                                style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">5</button>
+
+                        </div>
+
+                        <textarea class="form-control feedback-text mb-2"></textarea>
+
+                        <button class="submit-btn btn btn-sm"
+                            style="background:rgb(226,96,2);color:white">
+                            Submit
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4 col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100 movie-card">
+
+                    <img src="https://wallpapers.oneindia.com/ph-1024x768/2019/05/maharshi_1557295639140.jpg"
+                        class="card-img-top"
+                        style="height:230px;object-fit:cover">
+
+                    <div class="card-body">
+
+                        <h5 style="color:rgb(226,96,2)">Maharshi</h5>
+
+                        <div class="rating mb-2">
+
+                            <button class="btn btn-sm rate-btn"
+                                style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">1</button>
+
+                            <button class="btn btn-sm rate-btn"
+                                style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">2</button>
+
+                            <button class="btn btn-sm rate-btn"
+                                style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">3</button>
+
+                            <button class="btn btn-sm rate-btn"
+                                style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">4</button>
+
+                            <button class="btn btn-sm rate-btn"
+                                style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">5</button>
+
+                        </div>
+
+                        <textarea class="form-control feedback-text mb-2"></textarea>
+
+                        <button class="submit-btn btn btn-sm"
+                            style="background:rgb(226,96,2);color:white">
+                            Submit
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            
+
+        </div>
+
+    </div>
+
+
+
+    <div class="container text-center mt-4">
+
+        <button id="add_movie"
+            class="btn me-3"
+            style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">
+            Add Movie
+        </button>
+
+        <button id="delete_movie"
+            class="btn"
+            style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">
+            Delete Movie
+        </button>
+
+    </div>
+
+
+
+    <div class="adding_details mt-3"
+        style="display:none;max-width:300px;margin:auto;border:1px solid rgb(226,96,2);padding:15px">
+
+        <form id="adding_details">
+
+            <input type="text" id="add_movie_name"
+                placeholder="Movie name"
+                class="form-control mb-2">
+
+            <input type="text" id="add_image_address"
+                placeholder="Image URL"
+                class="form-control mb-2">
+
+            <button class="btn w-100"
+                style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">
+                Submit
+            </button>
+
+        </form>
+
+    </div>
+
+
+
+    <div class="deleting_movie mt-3"
+        style="display:none;max-width:300px;margin:auto;border:1px solid rgb(226,96,2);padding:15px">
+
+        <form id="deleting_movie">
+
+            <input type="text" id="delete_movie_name"
+                placeholder="Movie name"
+                class="form-control mb-2">
+
+            <button class="btn w-100"
+                style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">
+                Delete
+            </button>
+
+        </form>
+
+    </div>
+
+
+
+    <div class="container mt-5">
+
+        <h3 style="color:white">Feedbacks</h3>
+
+        <div id="feedbackList"></div>
+
+    </div>
+
+
+
+    <script src="https://code.jquery.com/jquery-4.0.0.js"></script>
+
+    <script>
+
+        var userName = localStorage.getItem("userName") || "user";
+        var userRole = localStorage.getItem("userRole") || "user";
+
+        var allFeedbacks =
+            JSON.parse(localStorage.getItem("allFeedbacks")) || [];
+
+
+        $("#logoutBtn").click(function () {
+
+            localStorage.removeItem("userName");
+            localStorage.removeItem("userRole");
+
+            window.location.href = "index.html";
+
+        });
+
+
+
+        if (userRole !== "admin") {
+
+            $("#add_movie").hide();
+            $("#delete_movie").hide();
+
+        }
+
+
+
+        $("#add_movie").click(function () {
+
+            $(".adding_details").toggle();
+
+        });
+
+        $("#delete_movie").click(function () {
+
+            $(".deleting_movie").toggle();
+
+        });
+
+
+
+        $(document).on("click", ".rate-btn", function () {
+
+            $(this)
+                .closest(".movie-card")
+                .find(".rate-btn")
+                .css({
+                    background: "",
+                    color: "rgb(226,96,2)"
+                });
+
+            $(this).css({
+                background: "orange",
+                color: "black"
+            });
+
+            $(this)
+                .closest(".movie-card")
+                .data("rating", $(this).text());
+
+        });
+
+
+
+        $(document).on("click", ".submit-btn", function () {
+
+            var card = $(this).closest(".movie-card");
+
+            var rating = card.data("rating");
+            var feedback = card.find(".feedback-text").val();
+            var movie = card.find("h5").text();
+
+            if (!rating) {
+                alert("Select rating");
+                return;
+            }
+
+            if (feedback === "") {
+                alert("Write feedback");
+                return;
+            }
+
+            var obj = {
+                id: Date.now(),
+                user: userName,
+                movie: movie,
+                feedback: feedback,
+                rating: rating
+            };
+
+            allFeedbacks.push(obj);
+
+            localStorage.setItem(
+                "allFeedbacks",
+                JSON.stringify(allFeedbacks)
+            );
+
+            displayAllFeedbacks();
+
+            card.find(".feedback-text").val("");
+
+        });
+
+
+
+        function displayAllFeedbacks() {
+
+            $("#feedbackList").html("");
+
+            allFeedbacks.forEach(function (item) {
+
+                var deleteBtn = "";
+                var editBtn = "";
+
+                if (userRole === "admin") {
+
+                    deleteBtn = `<button
+                        class="delete-feedback btn btn-sm ms-2"
+                        data-id="${item.id}"
+                        style="background:black;color:white">
+                        Delete
+                    </button>`;
+
+                }
+
+                if (userRole !== "admin" && item.user === userName) {
+
+                    editBtn = `<button
+                        class="edit-feedback btn btn-sm ms-2"
+                        data-id="${item.id}"
+                        style="background:black;color:white">
+                        Edit
+                    </button>`;
+
+                }
+
+                var html = `
+                <div style="background:rgb(226,96,2);padding:20px;color:white;margin-bottom:10px">
+
+                    <p><strong>User :</strong> ${item.user}</p>
+                    <p><strong>Movie :</strong> ${item.movie}</p>
+                    <p><strong>Feedback :</strong> ${item.feedback}</p>
+                    <p><strong>Rating :</strong> ${item.rating}</p>
+
+                    ${editBtn}
+                    ${deleteBtn}
+
+                </div>`;
+
+                $("#feedbackList").append(html);
+
+            });
+
+        }
+
+        displayAllFeedbacks();
+
+
+
+        $(document).on("click", ".edit-feedback", function () {
+
+            var id = $(this).data("id");
+
+            var item = allFeedbacks.find(x => x.id === id);
+
+            var newFeedback = prompt(
+                "Edit feedback",
+                item.feedback
+            );
+
+            if (newFeedback === null || newFeedback.trim() === "") return;
+
+            item.feedback = newFeedback;
+
+            localStorage.setItem(
+                "allFeedbacks",
+                JSON.stringify(allFeedbacks)
+            );
+
+            displayAllFeedbacks();
+
+        });
+
+
+
+        $(document).on("click", ".delete-feedback", function () {
+
+            var id = $(this).data("id");
+
+            allFeedbacks =
+                allFeedbacks.filter(x => x.id !== id);
+
+            localStorage.setItem(
+                "allFeedbacks",
+                JSON.stringify(allFeedbacks)
+            );
+
+            displayAllFeedbacks();
+
+        });
+
+
+
+        $("#adding_details").submit(function (e) {
+
+            e.preventDefault();
+
+            var name = $("#add_movie_name").val();
+            var img = $("#add_image_address").val();
+
+            if (name === "") {
+                alert("Enter movie name");
+                return;
+            } 
+            if (img === "") {
+                alert("Enter movie address URL");
+                return;
+            }
+
+            var card = `
+            <div class="col-md-4 col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100 movie-card">
+
+                    <img src="${img}" alt="There is no photo"
+                        class="card-img-top"
+                        style="height:230px;object-fit:cover">
+
+                    <div class="card-body">
+
+                        <h5 style="color:rgb(226,96,2)">
+                            ${name}
+                        </h5>
+
+                        <div class="rating mb-2">
+
+                            <button class="btn btn-sm rate-btn"
+                            style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">1</button>
+
+                            <button class="btn btn-sm rate-btn"
+                            style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">2</button>
+
+                            <button class="btn btn-sm rate-btn"
+                            style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">3</button>
+
+                            <button class="btn btn-sm rate-btn"
+                            style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">4</button>
+
+                            <button class="btn btn-sm rate-btn"
+                            style="border:1px solid rgb(226,96,2);color:rgb(226,96,2)">5</button>
+
+                        </div>
+
+                        <textarea class="form-control feedback-text mb-2"></textarea>
+
+                        <button class="submit-btn btn btn-sm"
+                        style="background:rgb(226,96,2);color:white">
+                        Submit
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>`;
+
+            $(".movies-section").append(card);
+
+            $("#add_movie_name").val("");
+            $("#add_image_address").val("");
+
+            $(".adding_details").hide();
+
+        });
+
+
+
+        $("#deleting_movie").submit(function (e) {
+
+            e.preventDefault();
+
+            var movie =
+                $("#delete_movie_name")
+                    .val()
+                    .toLowerCase();
+            if (!movie.trim()) {
+                alert("Please enter movie name");
+                return;
+            }
+
+            var found = false;
+
+            $(".movie-card").each(function () {
+
+                var title =
+                    $(this)
+                        .find("h5")
+                        .text()
+                        .toLowerCase();
+
+                if (title === movie) {
+
+                    $(this)
+                        .closest(".col-md-4")
+                        .remove();
+
+                    found = true;
+
+                }
+
+            });
+
+            if (!found) {
+                alert("There is no movie with that name");
+            }
+            
+            $("#delete_movie_name").val("");
+
+            $(".deleting_movie").hide();
+
+        });
+
+    </script>
+
+</body>
+
+</html> 
